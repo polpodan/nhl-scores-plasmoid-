@@ -1,1068 +1,1136 @@
 # Swedish translations for nhl-scores-plasmoid
 msgid ""
 msgstr ""
-"Project-Id-Version: nhl-scores-plasmoid 5.3\n"
+"Project-Id-Version: nhl-scores-plasmoid 6.3.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-12 08:49-0400\n"
+"POT-Creation-Date: 2026-10-18 20:40-0400\n"
 "Language: sv\n"
+"PO-Revision-Date: 2026-10-18 20:40-0400\n"
+"Last-Translator: NHL Scores contributors\n"
+"Language-Team: Swedish\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../contents/ui/components/StateLayer.qml:11
-#: ../contents/ui/views/BracketView.qml:44
-#: ../contents/ui/CompactRepresentation.qml:41
-msgid "Loading…"
-msgstr "Laddar…"
-
-#: ../contents/ui/views/FranchiseLeadersView.qml:26
-#: ../contents/ui/views/ScheduleView.qml:36
-#: ../contents/ui/views/StandingsView.qml:31
-msgid "‹ Team"
-msgstr "‹ Lag"
-
-#: ../contents/ui/views/FranchiseLeadersView.qml:38
-#: ../contents/ui/views/TeamHubView.qml:207
-msgid "Franchise Leaders"
-msgstr ""
-
-#: ../contents/ui/views/FranchiseLeadersView.qml:80
-#: ../contents/ui/views/LeadersView.qml:182
-msgid "Points"
-msgstr "Poäng"
-
-#: ../contents/ui/views/FranchiseLeadersView.qml:97
-#: ../contents/ui/views/PlayerView.qml:328
-#: ../contents/ui/views/PlayerView.qml:382
-#: ../contents/ui/views/DetailView.qml:139
-#: ../contents/ui/views/LeadersView.qml:187
-msgid "Goals"
-msgstr "Mål"
-
-#: ../contents/ui/views/FranchiseLeadersView.qml:114
-#: ../contents/ui/views/PlayerView.qml:329
-#: ../contents/ui/views/PlayerView.qml:383
-#: ../contents/ui/views/LeadersView.qml:192
-msgid "Assists"
-msgstr "Assist"
-
-#: ../contents/ui/views/FranchiseLeadersView.qml:128
-msgid "Active player"
-msgstr ""
-
-#: ../contents/ui/views/CalendarView.qml:55
-#: ../contents/ui/views/ScheduleView.qml:36
-#: ../contents/ui/views/StandingsView.qml:33
-#: ../contents/ui/views/TeamHubView.qml:28
-#: ../contents/ui/views/BracketView.qml:24
-msgid "‹ Back"
-msgstr "‹ Tillbaka"
-
-#: ../contents/ui/views/CalendarView.qml:72
-#: ../contents/ui/views/TeamHubView.qml:242 ../contents/ui/main.qml:777
-msgid "January"
-msgstr ""
-
-#: ../contents/ui/views/CalendarView.qml:72
-#: ../contents/ui/views/TeamHubView.qml:242 ../contents/ui/main.qml:777
-msgid "February"
-msgstr ""
-
-#: ../contents/ui/views/CalendarView.qml:72
-#: ../contents/ui/views/TeamHubView.qml:242 ../contents/ui/main.qml:777
-#, fuzzy
-msgid "March"
-msgstr "Sök"
-
-#: ../contents/ui/views/CalendarView.qml:72
-#: ../contents/ui/views/TeamHubView.qml:242 ../contents/ui/main.qml:777
-msgid "April"
-msgstr ""
-
-#: ../contents/ui/views/CalendarView.qml:73
-#: ../contents/ui/views/TeamHubView.qml:242 ../contents/ui/main.qml:778
-#, fuzzy
-msgid "May"
-msgstr "Måndag"
-
-#: ../contents/ui/views/CalendarView.qml:73
-#: ../contents/ui/views/TeamHubView.qml:242 ../contents/ui/main.qml:778
-msgid "June"
-msgstr ""
-
-#: ../contents/ui/views/CalendarView.qml:73
-#: ../contents/ui/views/TeamHubView.qml:242 ../contents/ui/main.qml:778
-msgid "July"
-msgstr ""
-
-#: ../contents/ui/views/CalendarView.qml:73
-#: ../contents/ui/views/TeamHubView.qml:242 ../contents/ui/main.qml:778
-msgid "August"
-msgstr ""
-
-#: ../contents/ui/views/CalendarView.qml:74
-#: ../contents/ui/views/TeamHubView.qml:242 ../contents/ui/main.qml:779
-msgid "September"
-msgstr ""
-
-#: ../contents/ui/views/CalendarView.qml:74
-#: ../contents/ui/views/TeamHubView.qml:242 ../contents/ui/main.qml:779
-msgid "October"
-msgstr ""
-
-#: ../contents/ui/views/CalendarView.qml:74
-#: ../contents/ui/views/TeamHubView.qml:242 ../contents/ui/main.qml:779
-msgid "November"
-msgstr ""
-
-#: ../contents/ui/views/CalendarView.qml:74
-#: ../contents/ui/views/TeamHubView.qml:242 ../contents/ui/main.qml:779
-msgid "December"
-msgstr ""
-
-#: ../contents/ui/views/CalendarView.qml:105
-msgid "Today"
-msgstr "Idag"
-
-#: ../contents/ui/views/CalendarView.qml:120
-#: ../contents/ui/views/TeamHubView.qml:259
-msgid "Su"
-msgstr ""
-
-#: ../contents/ui/views/CalendarView.qml:120
-#: ../contents/ui/views/TeamHubView.qml:259
-msgid "Mo"
-msgstr ""
-
-#: ../contents/ui/views/CalendarView.qml:120
-#: ../contents/ui/views/TeamHubView.qml:259
-msgid "Tu"
-msgstr ""
-
-#: ../contents/ui/views/CalendarView.qml:120
-#: ../contents/ui/views/TeamHubView.qml:259
-#, fuzzy
-msgid "We"
-msgstr "V"
-
-#: ../contents/ui/views/CalendarView.qml:120
-#: ../contents/ui/views/TeamHubView.qml:259
-msgid "Th"
-msgstr ""
-
-#: ../contents/ui/views/CalendarView.qml:120
-#: ../contents/ui/views/TeamHubView.qml:259
-msgid "Fr"
-msgstr ""
-
-#: ../contents/ui/views/CalendarView.qml:120
-#: ../contents/ui/views/TeamHubView.qml:259
-msgid "Sa"
-msgstr ""
-
-#: ../contents/ui/views/PlayerView.qml:116
-msgid "‹ Search"
-msgstr "‹ Sök"
-
-#: ../contents/ui/views/PlayerView.qml:117
-msgid "‹ Stats"
-msgstr "‹ Statistik"
-
-#: ../contents/ui/views/PlayerView.qml:118
-#: ../contents/ui/views/LeadersView.qml:25
-#: ../contents/ui/views/StandingsView.qml:32
-#: ../contents/ui/views/TeamHubView.qml:28
-#: ../contents/ui/views/BracketView.qml:24
-#: ../contents/ui/views/SearchView.qml:29
-msgid "‹ Match"
-msgstr "‹ Match"
-
-#: ../contents/ui/views/PlayerView.qml:119
-msgid "‹ History"
-msgstr "‹ Historia"
-
-#: ../contents/ui/views/PlayerView.qml:120
-#, fuzzy
-msgid "‹ Leaders"
-msgstr "Poängligan"
-
-#: ../contents/ui/views/PlayerView.qml:141
-#: ../contents/ui/views/PlayerView.qml:378
-msgid "Season"
-msgstr "Säsong"
-
-#: ../contents/ui/views/PlayerView.qml:149 ../contents/ui/main.qml:1765
-msgid "Playoffs"
-msgstr "Slutspel"
-
-#: ../contents/ui/views/PlayerView.qml:251
-msgid "years"
-msgstr ""
-
-#: ../contents/ui/views/PlayerView.qml:262
-msgid "Height:"
-msgstr ""
-
-#: ../contents/ui/views/PlayerView.qml:262
-msgid "Weight:"
-msgstr ""
-
-#: ../contents/ui/views/PlayerView.qml:271
-msgid "Born:"
-msgstr ""
-
-#: ../contents/ui/views/PlayerView.qml:286
-msgid "Birthplace:"
-msgstr ""
-
-#: ../contents/ui/views/PlayerView.qml:304
-msgid "Season stats"
-msgstr "Säsongsstatistik"
-
-#: ../contents/ui/views/PlayerView.qml:304
-msgid "Playoff stats"
-msgstr "Slutspelsstatistik"
-
-#: ../contents/ui/views/PlayerView.qml:321
-#: ../contents/ui/views/PlayerView.qml:327
-#: ../contents/ui/views/PlayerView.qml:381
-#: ../contents/ui/views/ScheduleView.qml:260
-#: ../contents/ui/views/ScheduleView.qml:318
-msgid "PJ"
-msgstr "M"
-
-#: ../contents/ui/views/PlayerView.qml:322
-#: ../contents/ui/views/PlayerView.qml:382
-#: ../contents/ui/views/ScheduleView.qml:319
-msgid "W"
-msgstr "V"
-
-#: ../contents/ui/views/PlayerView.qml:323
-#: ../contents/ui/views/PlayerView.qml:384
-#: ../contents/ui/views/ScheduleView.qml:321
-#: ../contents/ui/views/LeadersView.qml:216
-msgid "GAA"
-msgstr "GAA"
-
-#: ../contents/ui/views/PlayerView.qml:324
-#: ../contents/ui/views/PlayerView.qml:385
-#: ../contents/ui/views/ScheduleView.qml:322
-#: ../contents/ui/views/LeadersView.qml:221
-msgid "SV%"
-msgstr "R%"
-
-#: ../contents/ui/views/PlayerView.qml:325
-msgid "SHO"
-msgstr "HN"
-
-#: ../contents/ui/views/PlayerView.qml:330
-#: ../contents/ui/views/PlayerView.qml:384
-#: ../contents/ui/views/ScheduleView.qml:263
-msgid "PTS"
-msgstr "P"
-
-#: ../contents/ui/views/PlayerView.qml:366
-msgid "Season history"
-msgstr "Säsongshistoria"
-
-#: ../contents/ui/views/PlayerView.qml:366
-msgid "Playoff history"
-msgstr "Slutspelshistoria"
-
-#: ../contents/ui/views/PlayerView.qml:380
-#: ../contents/ui/views/StandingsView.qml:191
-msgid "Team"
-msgstr "Lag"
-
-#: ../contents/ui/views/PlayerView.qml:383
-#: ../contents/ui/views/ScheduleView.qml:320
-msgid "L"
-msgstr "F"
-
-#: ../contents/ui/views/PlayerView.qml:385
-#: ../contents/ui/views/ScheduleView.qml:264
-msgid "+/-"
-msgstr ""
-
-#: ../contents/ui/views/PlayerView.qml:489
-#: ../contents/ui/views/TeamHubView.qml:140
-#, fuzzy
-msgid "Last games"
-msgstr "Inga matcher"
-
-#: ../contents/ui/views/DetailView.qml:46
-#: ../contents/ui/views/StandingsView.qml:42
-#: ../contents/ui/views/DesktopRepresentation.qml:110
-msgid "Standings"
-msgstr "Tabell"
-
-#: ../contents/ui/views/DetailView.qml:53
-#: ../contents/ui/views/LeadersView.qml:31
-#: ../contents/ui/views/DesktopRepresentation.qml:116
-msgid "Leaders"
-msgstr "Poängligan"
-
-#: ../contents/ui/views/DetailView.qml:61
-#, fuzzy
-msgid "2026 Playoffs"
-msgstr "Slutspel"
-
-#: ../contents/ui/views/DetailView.qml:69
-#: ../contents/ui/views/SearchView.qml:38
-#: ../contents/ui/views/SearchView.qml:77
-msgid "Search"
-msgstr "Sök"
-
-#: ../contents/ui/views/DetailView.qml:150
-#, fuzzy
-msgid "Penalties"
-msgstr "Boxplay %"
-
-#: ../contents/ui/views/DetailView.qml:161
-msgid "Stars"
-msgstr ""
-
-#: ../contents/ui/views/ScheduleView.qml:62
-#: ../contents/ui/views/ScheduleView.qml:73
-#: ../contents/ui/views/TeamHubView.qml:213
-msgid "Stats"
-msgstr "Statistik"
-
-#: ../contents/ui/views/ScheduleView.qml:62
-#: ../contents/ui/views/ScheduleView.qml:73
-msgid "Schedule"
-msgstr "Spelschema"
-
-#: ../contents/ui/views/ScheduleView.qml:138
-#: ../contents/ui/views/TeamHubView.qml:164
-#: ../contents/ui/views/detail/MatchPreview.qml:136
-msgid "vs"
-msgstr ""
-
-#: ../contents/ui/views/ScheduleView.qml:138
-#: ../contents/ui/views/TeamHubView.qml:164
-msgid "@"
-msgstr ""
-
-#: ../contents/ui/views/ScheduleView.qml:173
-msgid "LIVE"
-msgstr "LIVE"
-
-#: ../contents/ui/views/ScheduleView.qml:215
-#: ../contents/ui/views/DayView.qml:73
-#: ../contents/ui/CompactRepresentation.qml:41 ../contents/ui/main.qml:411
-msgid "No games"
-msgstr "Inga matcher"
-
-#: ../contents/ui/views/ScheduleView.qml:259
-#: ../contents/ui/views/ScheduleView.qml:317
-msgid "Player"
-msgstr "Spelare"
-
-#: ../contents/ui/views/ScheduleView.qml:261
-msgid "B"
-msgstr ""
-
-#: ../contents/ui/views/ScheduleView.qml:262
-msgid "A"
-msgstr ""
-
-#: ../contents/ui/views/ScheduleView.qml:303
-#: ../contents/ui/views/LeadersView.qml:202
-msgid "Goalies"
-msgstr "Målvakter"
-
-#: ../contents/ui/views/LeadersView.qml:46
-msgid "Fwd"
-msgstr ""
-
-#: ../contents/ui/views/LeadersView.qml:47
-msgid "Def"
-msgstr ""
-
-#: ../contents/ui/views/LeadersView.qml:48
-#, fuzzy
-msgid "Goal"
-msgstr "Mål"
-
-#: ../contents/ui/views/LeadersView.qml:197
-#: ../contents/ui/views/detail/MatchStats.qml:110
-msgid "PIM"
-msgstr "UTV"
-
-#: ../contents/ui/views/LeadersView.qml:206
-#: ../contents/ui/views/detail/MatchPreview.qml:90
-msgid "Wins"
-msgstr "Vinster"
-
-#: ../contents/ui/views/LeadersView.qml:211
-msgid "Shutouts"
-msgstr "Hållna nollor"
-
-#: ../contents/ui/views/StandingsView.qml:55 ../contents/ui/main.qml:2773
-msgid "Wild Card"
-msgstr "Wild Card"
-
-#: ../contents/ui/views/StandingsView.qml:68
-msgid "Divisions"
-msgstr "Divisioner"
-
-#: ../contents/ui/views/StandingsView.qml:81
-msgid "League"
-msgstr "Liga"
-
-#: ../contents/ui/views/StandingsView.qml:348
-msgid "Clinched Playoff Spot"
-msgstr "Klar för slutspel"
-
-#: ../contents/ui/views/StandingsView.qml:348
-msgid "Clinched Division"
-msgstr "Divisionsvinnare"
-
-#: ../contents/ui/views/StandingsView.qml:348
-msgid "Clinched Conference"
-msgstr "Konferensvinnare"
-
-#: ../contents/ui/views/StandingsView.qml:353
-msgid "Eliminated from Playoffs"
-msgstr "Eliminerad från slutspel"
-
-#: ../contents/ui/views/TeamHubView.qml:28
-msgid "‹ Standings"
-msgstr "‹ Tabell"
-
-#: ../contents/ui/views/TeamHubView.qml:47
-#: ../contents/ui/views/TeamHubView.qml:201
-#, fuzzy
-msgid "Season Calendar"
-msgstr "Kalender"
-
-#: ../contents/ui/views/TeamHubView.qml:367
-msgid "Home"
-msgstr ""
-
-#: ../contents/ui/views/TeamHubView.qml:372
-msgid "Away"
-msgstr ""
-
-#: ../contents/ui/views/DesktopRepresentation.qml:40
-#: ../contents/ui/views/DayView.qml:168 ../contents/ui/configDisplay.qml:181
-#: ../contents/ui/main.qml:431 ../contents/ui/main.qml:952
-msgid "Final"
-msgstr "Slutresultat"
-
-#: ../contents/ui/views/DesktopRepresentation.qml:89 ../contents/ui/main.qml:16
-#: ../contents/ui/main.qml:409
-msgid "NHL Scores"
-msgstr "NHL-resultat"
-
-#: ../contents/ui/views/DesktopRepresentation.qml:103
-msgid "just now"
-msgstr ""
-
-#: ../contents/ui/views/DesktopRepresentation.qml:104
-msgid "1 min ago"
-msgstr ""
-
-#: ../contents/ui/views/DesktopRepresentation.qml:105
-msgid "min ago"
-msgstr ""
-
-#: ../contents/ui/views/DesktopRepresentation.qml:302
-msgid "No games today"
-msgstr "Inga matcher idag"
-
-#: ../contents/ui/views/DesktopRepresentation.qml:328
-#, fuzzy
-msgid "No games for your team"
-msgstr "Inga matcher idag"
-
-#: ../contents/ui/views/DesktopRepresentation.qml:328
-msgid "No favorite team set"
-msgstr ""
-
-#: ../contents/ui/views/DayView.qml:26
-msgid "✕"
-msgstr ""
-
-#: ../contents/ui/views/DayView.qml:57
-msgid "Calendar"
-msgstr "Kalender"
-
-#: ../contents/ui/views/DayView.qml:166
-msgid "arena"
-msgstr ""
-
-#: ../contents/ui/views/DayView.qml:166
-msgid "local"
-msgstr ""
-
-#: ../contents/ui/views/SearchView.qml:56
-#, fuzzy
-msgid "Player name…"
-msgstr "Spelare"
-
-#: ../contents/ui/views/SearchView.qml:96
-msgid "Searching players…"
-msgstr ""
-
-#: ../contents/ui/views/SearchView.qml:163
-msgid "Retired"
-msgstr ""
-
-#: ../contents/ui/views/detail/MatchPreview.qml:24
-msgid "Season Comparison"
-msgstr "Säsongjämförelse"
-
-#: ../contents/ui/views/detail/MatchPreview.qml:31
-msgid "Power Play %"
-msgstr "Powerplay %"
-
-#: ../contents/ui/views/detail/MatchPreview.qml:32
-msgid "Penalty Kill %"
-msgstr "Boxplay %"
-
-#: ../contents/ui/views/detail/MatchPreview.qml:33
-#: ../contents/ui/views/detail/MatchStats.qml:110
-msgid "Faceoffs %"
-msgstr "Tekningar %"
-
-#: ../contents/ui/views/detail/MatchPreview.qml:34
-msgid "GF/G"
-msgstr "GM/M"
-
-#: ../contents/ui/views/detail/MatchPreview.qml:35
-msgid "GA/G"
-msgstr "IM/M"
-
-#: ../contents/ui/views/detail/MatchPreview.qml:64
-msgid "Season series"
-msgstr "Säsongens möten"
-
-#: ../contents/ui/views/detail/MatchPreview.qml:180
-msgid "Points leaders (last 5 games)"
-msgstr "Poängligan (senaste 5)"
-
-#: ../contents/ui/views/detail/MatchPreview.qml:227
-msgid "Probable goalies"
-msgstr "Troliga målvakter"
-
-#: ../contents/ui/views/detail/MatchStats.qml:73
-msgid "Shots on Goal"
-msgstr "Skott på mål"
-
-#: ../contents/ui/views/detail/MatchStats.qml:110
-msgid "Power Play"
-msgstr "Powerplay"
-
-#: ../contents/ui/views/detail/MatchStats.qml:110
-msgid "Hits"
-msgstr ""
-
-#: ../contents/ui/views/detail/MatchStats.qml:110
-msgid "Blocks"
-msgstr ""
-
-#: ../contents/ui/views/detail/MatchStats.qml:110
-msgid "Giveaways"
-msgstr ""
-
-#: ../contents/ui/views/detail/MatchStats.qml:110
-msgid "Takeaways"
-msgstr ""
-
-#: ../contents/ui/views/detail/GoalsList.qml:85
-#, fuzzy
-msgid "Assists: "
-msgstr "Assist"
-
-#: ../contents/ui/views/detail/GoalsList.qml:111
-msgid "unassisted"
-msgstr ""
-
-#: ../contents/ui/views/detail/GoalsList.qml:122
-msgid "Watch goal highlight"
-msgstr "Se måljubel"
-
-#: ../contents/ui/views/detail/DetailHeader.qml:67
-#: ../contents/ui/views/detail/DetailHeader.qml:197
-msgid "Record"
-msgstr ""
-
-#: ../contents/ui/configGeneral.qml:350
-msgid "Favorite teams"
-msgstr ""
-
-#: ../contents/ui/configGeneral.qml:368
-msgid "Select / deselect all teams"
-msgstr ""
-
-#: ../contents/ui/configGeneral.qml:433 ../contents/config/config.qml:7
+#: contents/config/config.qml:6
+msgid "General"
+msgstr "Allmänt"
+
+#: contents/config/config.qml:7 contents/ui/configGeneral.qml:435
 msgid "Display"
 msgstr "Skärm"
 
-#: ../contents/ui/configGeneral.qml:439
-#, fuzzy
+#: contents/ui/components/StateLayer.qml:11
+#: contents/ui/CompactRepresentation.qml:64
+msgid "Loading…"
+msgstr "Laddar…"
+
+#: contents/ui/views/detail/MatchStats.qml:73
+msgid "Shots on Goal"
+msgstr "Skott på mål"
+
+#: contents/ui/views/detail/MatchStats.qml:110
+#: contents/ui/views/detail/MatchPreview.qml:33
+msgid "Faceoffs %"
+msgstr "Tekningar %"
+
+#: contents/ui/views/detail/MatchStats.qml:110
+msgid "Power Play"
+msgstr "Powerplay"
+
+#: contents/ui/views/detail/MatchStats.qml:110
+msgid "Hits"
+msgstr "Tacklingar"
+
+#: contents/ui/views/detail/MatchStats.qml:110
+msgid "Blocks"
+msgstr "Blockerade skott"
+
+#: contents/ui/views/detail/MatchStats.qml:110
+msgid "Giveaways"
+msgstr "Puckförluster"
+
+#: contents/ui/views/detail/MatchStats.qml:110
+msgid "Takeaways"
+msgstr "Puckvinster"
+
+#: contents/ui/views/detail/MatchStats.qml:110
+#: contents/ui/views/LeadersView.qml:284
+msgid "PIM"
+msgstr "UTV"
+
+#: contents/ui/views/detail/DetailHeader.qml:69
+#: contents/ui/views/detail/DetailHeader.qml:201
+msgid "Record"
+msgstr "Facit"
+
+#: contents/ui/views/detail/DetailHeader.qml:142
+msgid "Intermission"
+msgstr "Periodpaus"
+
+#: contents/ui/views/detail/MatchPreview.qml:24
+msgid "Season Comparison"
+msgstr "Säsongjämförelse"
+
+#: contents/ui/views/detail/MatchPreview.qml:31
+msgid "Power Play %"
+msgstr "Powerplay %"
+
+#: contents/ui/views/detail/MatchPreview.qml:32
+msgid "Penalty Kill %"
+msgstr "Boxplay %"
+
+#: contents/ui/views/detail/MatchPreview.qml:34
+msgid "GF/G"
+msgstr "GM/M"
+
+#: contents/ui/views/detail/MatchPreview.qml:35
+msgid "GA/G"
+msgstr "IM/M"
+
+#: contents/ui/views/detail/MatchPreview.qml:70
+msgid "Previous series games"
+msgstr "Tidigare matcher i serien"
+
+#: contents/ui/views/detail/MatchPreview.qml:91
+msgid "Regular season series"
+msgstr "Säsongens möten"
+
+#: contents/ui/views/detail/MatchPreview.qml:97
+#: contents/ui/views/FranchiseLeadersView.qml:197
+#: contents/ui/views/LeadersView.qml:293
+msgid "Wins"
+msgstr "Vinster"
+
+#: contents/ui/views/detail/MatchPreview.qml:128
+#: contents/ui/views/TeamHubView.qml:195 contents/ui/views/ScheduleView.qml:147
+msgid "vs"
+msgstr "mot"
+
+#: contents/ui/views/detail/MatchPreview.qml:143
+msgid "Points leaders (last 5 games)"
+msgstr "Poängligan (senaste 5)"
+
+#: contents/ui/views/detail/MatchPreview.qml:154
+#: contents/ui/views/detail/MatchPreview.qml:177
+msgid "G"
+msgstr "M"
+
+#: contents/ui/views/detail/MatchPreview.qml:155
+#: contents/ui/views/detail/MatchPreview.qml:178
+#: contents/ui/views/ScheduleView.qml:356
+msgid "A"
+msgstr "A"
+
+#: contents/ui/views/detail/MatchPreview.qml:156
+#: contents/ui/views/detail/MatchPreview.qml:179
+#: contents/ui/views/PlayerView.qml:282 contents/ui/views/PlayerView.qml:318
+#: contents/ui/views/ScheduleView.qml:357
+msgid "PTS"
+msgstr "P"
+
+#: contents/ui/views/detail/MatchPreview.qml:202
+msgid "Probable goalies"
+msgstr "Troliga målvakter"
+
+#: contents/ui/views/detail/GoalsList.qml:85
+msgid "Assists: "
+msgstr "Assist"
+
+#: contents/ui/views/detail/GoalsList.qml:111
+msgid "unassisted"
+msgstr "utan assist"
+
+#: contents/ui/views/detail/GoalsList.qml:122
+msgid "Watch goal highlight"
+msgstr "Se måljubel"
+
+#: contents/ui/views/detail/BoxscoreList.qml:64
+#: contents/ui/views/ScheduleView.qml:353
+#: contents/ui/views/ScheduleView.qml:411
+msgid "Player"
+msgstr "Spelare"
+
+#: contents/ui/views/detail/BoxscoreList.qml:109
+msgid "No player stats available yet."
+msgstr "Spelarstatistik är inte tillgänglig ännu."
+
+#: contents/ui/views/detail/BoxscoreList.qml:118
+#: contents/ui/views/ScheduleView.qml:397 contents/ui/views/LeadersView.qml:289
+msgid "Goalies"
+msgstr "Målvakter"
+
+#: contents/ui/views/StandingsView.qml:37
+#: contents/ui/views/FranchiseLeadersView.qml:26
+#: contents/ui/views/ScheduleView.qml:36
+msgid "‹ Team"
+msgstr "‹ Lag"
+
+#: contents/ui/views/StandingsView.qml:38 contents/ui/views/TeamHubView.qml:28
+#: contents/ui/views/SearchView.qml:29 contents/ui/views/PlayerView.qml:78
+#: contents/ui/views/LeadersView.qml:31
+msgid "‹ Match"
+msgstr "‹ Match"
+
+#: contents/ui/views/StandingsView.qml:39 contents/ui/views/CalendarView.qml:65
+#: contents/ui/views/TeamHubView.qml:28 contents/ui/views/BracketView.qml:101
+#: contents/ui/views/ScheduleView.qml:36
+msgid "‹ Back"
+msgstr "‹ Tillbaka"
+
+#: contents/ui/views/StandingsView.qml:48 contents/ui/views/DetailView.qml:46
+#: contents/ui/views/DesktopRepresentation.qml:183
+msgid "Standings"
+msgstr "Tabell"
+
+#: contents/ui/views/StandingsView.qml:61 contents/ui/main.qml:3058
+msgid "Wild Card"
+msgstr "Wild Card"
+
+#: contents/ui/views/StandingsView.qml:74
+msgid "Divisions"
+msgstr "Divisioner"
+
+#: contents/ui/views/StandingsView.qml:87
+msgid "League"
+msgstr "Liga"
+
+#: contents/ui/views/StandingsView.qml:199 contents/ui/views/PlayerView.qml:314
+msgid "Team"
+msgstr "Lag"
+
+#: contents/ui/views/StandingsView.qml:357
+msgid "Clinched Playoff Spot"
+msgstr "Klar för slutspel"
+
+#: contents/ui/views/StandingsView.qml:357
+msgid "Clinched Division"
+msgstr "Divisionsvinnare"
+
+#: contents/ui/views/StandingsView.qml:357
+msgid "Clinched Conference"
+msgstr "Konferensvinnare"
+
+#: contents/ui/views/StandingsView.qml:362
+msgid "Eliminated from Playoffs"
+msgstr "Eliminerad från slutspel"
+
+#: contents/ui/views/DetailView.qml:53
+#: contents/ui/views/DesktopRepresentation.qml:189
+#: contents/ui/views/LeadersView.qml:37
+msgid "Leaders"
+msgstr "Poängligan"
+
+#: contents/ui/views/DetailView.qml:61
+msgid "2026 Playoffs"
+msgstr "Slutspel"
+
+#: contents/ui/views/DetailView.qml:69 contents/ui/views/SearchView.qml:38
+#: contents/ui/views/SearchView.qml:77
+msgid "Search"
+msgstr "Sök"
+
+#: contents/ui/views/DetailView.qml:139 contents/ui/views/PlayerView.qml:241
+#: contents/ui/views/PlayerView.qml:280 contents/ui/views/PlayerView.qml:316
+#: contents/ui/views/FranchiseLeadersView.qml:178
+#: contents/ui/views/LeadersView.qml:274
+msgid "Goals"
+msgstr "Mål"
+
+#: contents/ui/views/DetailView.qml:150
+msgid "Penalties"
+msgstr "Boxplay %"
+
+#: contents/ui/views/DetailView.qml:160
+msgid "Boxscore"
+msgstr "Matchstatistik"
+
+#: contents/ui/views/DetailView.qml:171
+msgid "Stars"
+msgstr "Matchens stjärnor"
+
+#: contents/ui/views/DesktopRepresentation.qml:106
+#: contents/ui/views/DayView.qml:168 contents/ui/main.qml:483
+#: contents/ui/main.qml:1010 contents/ui/configDisplay.qml:190
+msgid "Final"
+msgstr "Slutresultat"
+
+#: contents/ui/views/DesktopRepresentation.qml:158 contents/ui/main.qml:16
+#: contents/ui/main.qml:461
+msgid "NHL Scores"
+msgstr "NHL-resultat"
+
+#: contents/ui/views/DesktopRepresentation.qml:174
+msgid "Offline"
+msgstr "Offline"
+
+#: contents/ui/views/DesktopRepresentation.qml:176
+msgid "just now"
+msgstr "just nu"
+
+#: contents/ui/views/DesktopRepresentation.qml:177
+msgid "1 min ago"
+msgstr "för 1 min sedan"
+
+#: contents/ui/views/DesktopRepresentation.qml:178
+msgid "min ago"
+msgstr "min sedan"
+
+#: contents/ui/views/DesktopRepresentation.qml:400
+#: contents/ui/views/DesktopRepresentation.qml:583
+msgid "No games today"
+msgstr "Inga matcher idag"
+
+#: contents/ui/views/DesktopRepresentation.qml:611
+msgid "No games for your team"
+msgstr "Inga matcher idag"
+
+#: contents/ui/views/DesktopRepresentation.qml:611
+msgid "No favorite team set"
+msgstr "Inget favoritlag valt"
+
+#: contents/ui/views/CalendarView.qml:84 contents/ui/views/TeamHubView.qml:273
+#: contents/ui/main.qml:808
+msgid "January"
+msgstr "januari"
+
+#: contents/ui/views/CalendarView.qml:84 contents/ui/views/TeamHubView.qml:273
+#: contents/ui/main.qml:808
+msgid "February"
+msgstr "februari"
+
+#: contents/ui/views/CalendarView.qml:84 contents/ui/views/TeamHubView.qml:273
+#: contents/ui/main.qml:808
+msgid "March"
+msgstr "Sök"
+
+#: contents/ui/views/CalendarView.qml:84 contents/ui/views/TeamHubView.qml:273
+#: contents/ui/main.qml:808
+msgid "April"
+msgstr "april"
+
+#: contents/ui/views/CalendarView.qml:85 contents/ui/views/TeamHubView.qml:273
+#: contents/ui/main.qml:809
+msgid "May"
+msgstr "Måndag"
+
+#: contents/ui/views/CalendarView.qml:85 contents/ui/views/TeamHubView.qml:273
+#: contents/ui/main.qml:809
+msgid "June"
+msgstr "juni"
+
+#: contents/ui/views/CalendarView.qml:85 contents/ui/views/TeamHubView.qml:273
+#: contents/ui/main.qml:809
+msgid "July"
+msgstr "juli"
+
+#: contents/ui/views/CalendarView.qml:85 contents/ui/views/TeamHubView.qml:273
+#: contents/ui/main.qml:809
+msgid "August"
+msgstr "augusti"
+
+#: contents/ui/views/CalendarView.qml:86 contents/ui/views/TeamHubView.qml:273
+#: contents/ui/main.qml:810
+msgid "September"
+msgstr "september"
+
+#: contents/ui/views/CalendarView.qml:86 contents/ui/views/TeamHubView.qml:273
+#: contents/ui/main.qml:810
+msgid "October"
+msgstr "oktober"
+
+#: contents/ui/views/CalendarView.qml:86 contents/ui/views/TeamHubView.qml:273
+#: contents/ui/main.qml:810
+msgid "November"
+msgstr "november"
+
+#: contents/ui/views/CalendarView.qml:86 contents/ui/views/TeamHubView.qml:273
+#: contents/ui/main.qml:810
+msgid "December"
+msgstr "december"
+
+#: contents/ui/views/CalendarView.qml:119
+msgid "Today"
+msgstr "Idag"
+
+#: contents/ui/views/CalendarView.qml:133 contents/ui/views/TeamHubView.qml:290
+msgid "Su"
+msgstr "Sö"
+
+#: contents/ui/views/CalendarView.qml:133 contents/ui/views/TeamHubView.qml:290
+msgid "Mo"
+msgstr "Må"
+
+#: contents/ui/views/CalendarView.qml:133 contents/ui/views/TeamHubView.qml:290
+msgid "Tu"
+msgstr "Ti"
+
+#: contents/ui/views/CalendarView.qml:133 contents/ui/views/TeamHubView.qml:290
+msgid "We"
+msgstr "V"
+
+#: contents/ui/views/CalendarView.qml:133 contents/ui/views/TeamHubView.qml:290
+msgid "Th"
+msgstr "To"
+
+#: contents/ui/views/CalendarView.qml:133 contents/ui/views/TeamHubView.qml:290
+msgid "Fr"
+msgstr "Fr"
+
+#: contents/ui/views/CalendarView.qml:133 contents/ui/views/TeamHubView.qml:290
+msgid "Sa"
+msgstr "Lö"
+
+#: contents/ui/views/TeamHubView.qml:28
+msgid "‹ Standings"
+msgstr "‹ Tabell"
+
+#: contents/ui/views/TeamHubView.qml:47 contents/ui/views/TeamHubView.qml:232
+msgid "Season Calendar"
+msgstr "Kalender"
+
+#: contents/ui/views/TeamHubView.qml:106
+msgid "%1 Stanley Cup"
+msgid_plural "%1 Stanley Cups"
+msgstr[0] "%1 Stanley Cup"
+msgstr[1] "%1 Stanley Cup-titlar"
+
+#: contents/ui/views/TeamHubView.qml:171
+msgid "Last games"
+msgstr "Inga matcher"
+
+#: contents/ui/views/TeamHubView.qml:195 contents/ui/views/ScheduleView.qml:147
+msgid "@"
+msgstr "borta mot"
+
+#: contents/ui/views/TeamHubView.qml:238
+#: contents/ui/views/FranchiseLeadersView.qml:38
+msgid "Franchise Leaders"
+msgstr "Klubbens främsta genom tiderna"
+
+#: contents/ui/views/TeamHubView.qml:244 contents/ui/views/ScheduleView.qml:75
+#: contents/ui/views/ScheduleView.qml:82
+msgid "Stats"
+msgstr "Statistik"
+
+#: contents/ui/views/TeamHubView.qml:398
+msgid "Home"
+msgstr "Hemma"
+
+#: contents/ui/views/TeamHubView.qml:403
+msgid "Away"
+msgstr "Borta"
+
+#: contents/ui/views/BracketView.qml:108
+msgid "🏆 STANLEY CUP PLAYOFFS 2026"
+msgstr "🏆 STANLEY CUP-SLUTSPELET 2026"
+
+#: contents/ui/views/BracketView.qml:126
+msgid "EASTERN CONFERENCE"
+msgstr "EASTERN CONFERENCE"
+
+#: contents/ui/views/BracketView.qml:156
+msgid "STANLEY CUP FINALS"
+msgstr "STANLEY CUP-FINAL"
+
+#: contents/ui/views/BracketView.qml:162
+msgid "WESTERN CONFERENCE"
+msgstr "WESTERN CONFERENCE"
+
+#: contents/ui/views/SearchView.qml:56
+msgid "Player name…"
+msgstr "Spelare"
+
+#: contents/ui/views/SearchView.qml:96
+msgid "Searching players…"
+msgstr "Söker efter spelare…"
+
+#: contents/ui/views/SearchView.qml:163
+msgid "Retired"
+msgstr "Avslutat karriären"
+
+#: contents/ui/views/DayView.qml:26
+msgid "✕"
+msgstr "✕"
+
+#: contents/ui/views/DayView.qml:57
+msgid "Calendar"
+msgstr "Kalender"
+
+#: contents/ui/views/DayView.qml:73 contents/ui/views/ScheduleView.qml:224
+#: contents/ui/CompactRepresentation.qml:64 contents/ui/main.qml:463
+msgid "No games"
+msgstr "Inga matcher"
+
+#: contents/ui/views/DayView.qml:166
+msgid "arena"
+msgstr "arena"
+
+#: contents/ui/views/DayView.qml:166
+msgid "local"
+msgstr "lokal tid"
+
+#: contents/ui/views/PlayerView.qml:76
+msgid "‹ Search"
+msgstr "‹ Sök"
+
+#: contents/ui/views/PlayerView.qml:77
+msgid "‹ Stats"
+msgstr "‹ Statistik"
+
+#: contents/ui/views/PlayerView.qml:79
+msgid "‹ History"
+msgstr "‹ Historia"
+
+#: contents/ui/views/PlayerView.qml:80
+msgid "‹ Leaders"
+msgstr "Poängligan"
+
+#: contents/ui/views/PlayerView.qml:101 contents/ui/views/PlayerView.qml:230
+#: contents/ui/views/PlayerView.qml:312
+msgid "Season"
+msgstr "Säsong"
+
+#: contents/ui/views/PlayerView.qml:109 contents/ui/views/PlayerView.qml:230
+#: contents/ui/main.qml:1930
+msgid "Playoffs"
+msgstr "Slutspel"
+
+#: contents/ui/views/PlayerView.qml:177 contents/ui/views/PlayerView.qml:178
+msgid "years"
+msgstr "år"
+
+#: contents/ui/views/PlayerView.qml:178
+msgid "Deceased"
+msgstr "Avliden"
+
+#: contents/ui/views/PlayerView.qml:190
+msgid "Height:"
+msgstr "Längd:"
+
+#: contents/ui/views/PlayerView.qml:190
+msgid "Weight:"
+msgstr "Vikt:"
+
+#: contents/ui/views/PlayerView.qml:197
+msgid "Born:"
+msgstr "Född:"
+
+#: contents/ui/views/PlayerView.qml:204
+msgid "Died:"
+msgstr "Avled:"
+
+#: contents/ui/views/PlayerView.qml:217
+msgid "Birthplace:"
+msgstr "Födelseort:"
+
+#: contents/ui/views/PlayerView.qml:238 contents/ui/views/PlayerView.qml:241
+#: contents/ui/views/PlayerView.qml:273 contents/ui/views/PlayerView.qml:279
+#: contents/ui/views/PlayerView.qml:315 contents/ui/views/ScheduleView.qml:354
+#: contents/ui/views/ScheduleView.qml:412
+msgid "PJ"
+msgstr "M"
+
+#: contents/ui/views/PlayerView.qml:238 contents/ui/views/PlayerView.qml:274
+#: contents/ui/views/PlayerView.qml:316 contents/ui/views/ScheduleView.qml:413
+msgid "W"
+msgstr "V"
+
+#: contents/ui/views/PlayerView.qml:242 contents/ui/views/PlayerView.qml:281
+#: contents/ui/views/PlayerView.qml:317
+#: contents/ui/views/FranchiseLeadersView.qml:184
+#: contents/ui/views/LeadersView.qml:279
+msgid "Assists"
+msgstr "Assist"
+
+#: contents/ui/views/PlayerView.qml:263
+msgid "Current season"
+msgstr "Aktuell säsong"
+
+#: contents/ui/views/PlayerView.qml:263
+msgid "Current playoffs"
+msgstr "Aktuellt slutspel"
+
+#: contents/ui/views/PlayerView.qml:275 contents/ui/views/PlayerView.qml:318
+#: contents/ui/views/ScheduleView.qml:415 contents/ui/views/LeadersView.qml:303
+msgid "GAA"
+msgstr "GAA"
+
+#: contents/ui/views/PlayerView.qml:276 contents/ui/views/PlayerView.qml:319
+#: contents/ui/views/ScheduleView.qml:416 contents/ui/views/LeadersView.qml:308
+msgid "SV%"
+msgstr "R%"
+
+#: contents/ui/views/PlayerView.qml:277
+msgid "SHO"
+msgstr "HN"
+
+#: contents/ui/views/PlayerView.qml:304
+msgid "Season history"
+msgstr "Säsongshistoria"
+
+#: contents/ui/views/PlayerView.qml:304
+msgid "Playoff history"
+msgstr "Slutspelshistoria"
+
+#: contents/ui/views/PlayerView.qml:317 contents/ui/views/ScheduleView.qml:414
+msgid "L"
+msgstr "F"
+
+#: contents/ui/views/PlayerView.qml:319 contents/ui/views/ScheduleView.qml:358
+msgid "+/-"
+msgstr "+/-"
+
+#: contents/ui/views/FranchiseLeadersView.qml:87
+#: contents/ui/views/LeadersView.qml:52
+msgid "Fwd"
+msgstr "Forwards"
+
+#: contents/ui/views/FranchiseLeadersView.qml:88
+#: contents/ui/views/LeadersView.qml:53
+msgid "Def"
+msgstr "Backar"
+
+#: contents/ui/views/FranchiseLeadersView.qml:89
+#: contents/ui/views/LeadersView.qml:54
+msgid "Goal"
+msgstr "Mål"
+
+#: contents/ui/views/FranchiseLeadersView.qml:135
+#: contents/ui/views/ScheduleView.qml:289 contents/ui/views/LeadersView.qml:152
+msgid "Reg"
+msgstr "Grundserie"
+
+#: contents/ui/views/FranchiseLeadersView.qml:136
+#: contents/ui/views/ScheduleView.qml:290 contents/ui/views/LeadersView.qml:153
+msgid "Post"
+msgstr "Slutspel"
+
+#: contents/ui/views/FranchiseLeadersView.qml:172
+#: contents/ui/views/LeadersView.qml:269
+msgid "Points"
+msgstr "Poäng"
+
+#: contents/ui/views/FranchiseLeadersView.qml:203
+#: contents/ui/views/LeadersView.qml:298
+msgid "Shutouts"
+msgstr "Hållna nollor"
+
+#: contents/ui/views/FranchiseLeadersView.qml:209
+msgid "Active player"
+msgstr "Aktiv spelare"
+
+#: contents/ui/views/ScheduleView.qml:182
+msgid "LIVE"
+msgstr "LIVE"
+
+#: contents/ui/views/ScheduleView.qml:355
+msgid "B"
+msgstr "M"
+
+#: contents/ui/CompactRepresentation.qml:79
+msgid "Offline - Cached data"
+msgstr "Offline – cachad data"
+
+#: contents/ui/configGeneral.qml:352
+msgid "Favorite teams"
+msgstr "Favoritlag"
+
+#: contents/ui/configGeneral.qml:370
+msgid "Select / deselect all teams"
+msgstr "Markera / avmarkera alla lag"
+
+#: contents/ui/configGeneral.qml:441
 msgid "Max games to display:"
 msgstr "Inga matcher idag"
 
-#: ../contents/ui/configGeneral.qml:447
-#, fuzzy
+#: contents/ui/configGeneral.qml:449
 msgid "Leaders limit:"
 msgstr "Poängligan"
 
-#: ../contents/ui/configGeneral.qml:460
+#: contents/ui/configGeneral.qml:462
 msgid "Franchise leaders limit:"
-msgstr ""
+msgstr "Antal klubbtoppar"
 
-#: ../contents/ui/configGeneral.qml:483
+#: contents/ui/configGeneral.qml:485
 msgid "Match display interval (hours relative to now)"
-msgstr ""
+msgstr "Visningsintervall för matcher (timmar från nu)"
 
-#: ../contents/ui/configGeneral.qml:522
+#: contents/ui/configGeneral.qml:524
 msgid "Past (-%1h)"
-msgstr ""
+msgstr "Tidigare (-%1 tim.)"
 
-#: ../contents/ui/configGeneral.qml:532
+#: contents/ui/configGeneral.qml:534
 msgid "Now"
-msgstr ""
+msgstr "Nu"
 
-#: ../contents/ui/configGeneral.qml:541
+#: contents/ui/configGeneral.qml:543
 msgid "Future (+%1h)"
-msgstr ""
+msgstr "Framåt (+%1 tim.)"
 
-#: ../contents/ui/configGeneral.qml:558
+#: contents/ui/configGeneral.qml:560
 msgid "Showing games from <b>%1h</b> to <b>+%2h</b>"
-msgstr ""
+msgstr "Visar matcher från <b>-%1 tim.</b> till <b>+%2 tim.</b>"
 
-#: ../contents/ui/configGeneral.qml:564
+#: contents/ui/configGeneral.qml:566
 msgid "Notifications"
-msgstr ""
+msgstr "Aviseringar"
 
-#: ../contents/ui/configGeneral.qml:570
-#, fuzzy
+#: contents/ui/configGeneral.qml:572
 msgid "Refresh interval:"
 msgstr "Uppdatera nu"
 
-#: ../contents/ui/configGeneral.qml:582
+#: contents/ui/configGeneral.qml:584
 msgid " sec"
-msgstr ""
+msgstr " sek"
 
-#: ../contents/ui/configGeneral.qml:584
+#: contents/ui/configGeneral.qml:586
 msgid "Enable system notifications:"
-msgstr ""
+msgstr "Aktivera systemaviseringar:"
 
-#: ../contents/ui/configGeneral.qml:589
+#: contents/ui/configGeneral.qml:591
 msgid "For all teams:"
-msgstr ""
+msgstr "För alla lag:"
 
-#: ../contents/ui/configGeneral.qml:595
+#: contents/ui/configGeneral.qml:597
 msgid "Goal blink duration:"
-msgstr ""
+msgstr "Målets blinktid:"
 
-#: ../contents/ui/configGeneral.qml:604
+#: contents/ui/configGeneral.qml:606
 msgid "sec."
-msgstr ""
+msgstr "sek."
 
-#: ../contents/ui/configGeneral.qml:606
+#: contents/ui/configGeneral.qml:608
 msgid "Goal sound volume:"
-msgstr ""
+msgstr "Målljudets volym:"
 
-#: ../contents/ui/configDisplay.qml:86
-msgid "Status badge colors"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:90
-#, fuzzy
-msgid "LIVE:"
-msgstr "LIVE"
-
-#: ../contents/ui/configDisplay.qml:95
-msgid "Choose LIVE color"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:121 ../contents/ui/configDisplay.qml:158
-#: ../contents/ui/configDisplay.qml:195
-msgid "Reset to default"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:127
-#, fuzzy
-msgid "Upcoming:"
-msgstr "Kommande"
-
-#: ../contents/ui/configDisplay.qml:132
-msgid "Choose Upcoming color"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:144 ../contents/ui/main.qml:954
-msgid "Upcoming"
-msgstr "Kommande"
-
-#: ../contents/ui/configDisplay.qml:164
-#, fuzzy
-msgid "Final:"
-msgstr "Slutresultat"
-
-#: ../contents/ui/configDisplay.qml:169
-msgid "Choose Final color"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:202
-msgid "Badge options"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:205
-msgid "Show OT/SO suffix in badge"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:210
-msgid "Show upcoming game time under badge"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:217
-msgid "Team display"
-msgstr "Lagvisning"
-
-#: ../contents/ui/configDisplay.qml:220
-msgid "Icon style:"
-msgstr "Ikonstil:"
-
-#: ../contents/ui/configDisplay.qml:223
-msgid "Pastilles"
-msgstr "Brickor"
-
-#: ../contents/ui/configDisplay.qml:228
-msgid "Logos"
-msgstr "Logotyper"
-
-#: ../contents/ui/configDisplay.qml:236
-msgid "Layout"
-msgstr "Layout"
-
-#: ../contents/ui/configDisplay.qml:239
-msgid "Desktop:"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:240
-msgid "Compact desktop mode (favorite team only)"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:247
-msgid "Score layout:"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:248
-msgid "Score below (column)"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:248
-msgid "Score next to name (row)"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:248
-msgid "Ultra-compact (dots + score)"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:264
-msgid "N/A (desktop widget)"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:264
-msgid "Fixed (vertical panel)"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:270
-msgid "Spacing between games:"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:283
-msgid "Date mode:"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:284
-msgid "Local timezone (computer)"
-msgstr ""
-
-#: ../contents/ui/configDisplay.qml:284
-msgid "Venue timezone (arena)"
-msgstr ""
-
-#: ../contents/ui/main.qml:287 ../contents/ui/main.qml:337
+#: contents/ui/main.qml:321 contents/ui/main.qml:371
 msgid "Shootout"
 msgstr "Straffar"
 
-#: ../contents/ui/main.qml:288 ../contents/ui/main.qml:289
-#: ../contents/ui/main.qml:338 ../contents/ui/main.qml:339
+#: contents/ui/main.qml:322 contents/ui/main.qml:323 contents/ui/main.qml:372
+#: contents/ui/main.qml:373
 msgid "Overtime"
 msgstr "Förlängning"
 
-#: ../contents/ui/main.qml:290 ../contents/ui/main.qml:340
+#: contents/ui/main.qml:324 contents/ui/main.qml:374
 msgid "1st period"
 msgstr "Period 1"
 
-#: ../contents/ui/main.qml:291 ../contents/ui/main.qml:341
+#: contents/ui/main.qml:325 contents/ui/main.qml:375
 msgid "2nd period"
 msgstr "Period 2"
 
-#: ../contents/ui/main.qml:292 ../contents/ui/main.qml:342
+#: contents/ui/main.qml:326 contents/ui/main.qml:376
 msgid "3rd period"
 msgstr "Period 3"
 
-#: ../contents/ui/main.qml:293 ../contents/ui/main.qml:343
+#: contents/ui/main.qml:327 contents/ui/main.qml:377
 msgid "Period"
 msgstr "Period"
 
-#: ../contents/ui/main.qml:312
+#: contents/ui/main.qml:346
 msgid "No goals recorded."
-msgstr ""
+msgstr "Inga mål registrerade."
 
-#: ../contents/ui/main.qml:390
+#: contents/ui/main.qml:439
 msgid "Refresh now"
 msgstr "Uppdatera nu"
 
-#: ../contents/ui/main.qml:551
-#, fuzzy
+#: contents/ui/main.qml:622
 msgid "GOAL!"
 msgstr "MÅL"
 
-#: ../contents/ui/main.qml:552
-#, fuzzy
+#: contents/ui/main.qml:623
 msgid "GOAL: %1"
 msgstr "MÅL"
 
-#: ../contents/ui/main.qml:775
+#: contents/ui/main.qml:806
 msgid "Sunday"
 msgstr "Söndag"
 
-#: ../contents/ui/main.qml:775
+#: contents/ui/main.qml:806
 msgid "Monday"
 msgstr "Måndag"
 
-#: ../contents/ui/main.qml:775
+#: contents/ui/main.qml:806
 msgid "Tuesday"
 msgstr "Tisdag"
 
-#: ../contents/ui/main.qml:775
+#: contents/ui/main.qml:806
 msgid "Wednesday"
 msgstr "Onsdag"
 
-#: ../contents/ui/main.qml:776
+#: contents/ui/main.qml:807
 msgid "Thursday"
 msgstr "Torsdag"
 
-#: ../contents/ui/main.qml:776
+#: contents/ui/main.qml:807
 msgid "Friday"
 msgstr "Fredag"
 
-#: ../contents/ui/main.qml:776
+#: contents/ui/main.qml:807
 msgid "Saturday"
 msgstr "Lördag"
 
-#: ../contents/ui/main.qml:916
+#: contents/ui/main.qml:974
 msgid "OT"
 msgstr "OT"
 
-#: ../contents/ui/main.qml:916 ../contents/ui/main.qml:921
-#: ../contents/ui/main.qml:927 ../contents/ui/main.qml:965
+#: contents/ui/main.qml:974 contents/ui/main.qml:979 contents/ui/main.qml:985
+#: contents/ui/main.qml:1023
 msgid "SO"
 msgstr "STR"
 
-#: ../contents/ui/main.qml:921 ../contents/ui/main.qml:928
+#: contents/ui/main.qml:979 contents/ui/main.qml:986
 msgid "1st"
 msgstr "1:a"
 
-#: ../contents/ui/main.qml:921 ../contents/ui/main.qml:929
+#: contents/ui/main.qml:979 contents/ui/main.qml:987
 msgid "2nd"
 msgstr "2:a"
 
-#: ../contents/ui/main.qml:921 ../contents/ui/main.qml:930
+#: contents/ui/main.qml:979 contents/ui/main.qml:988
 msgid "3rd"
 msgstr "3:e"
 
-#: ../contents/ui/main.qml:1147
+#: contents/ui/main.qml:1012 contents/ui/configDisplay.qml:153
+msgid "Upcoming"
+msgstr "Kommande"
+
+#: contents/ui/main.qml:1211
 msgid "Standings not available for simulation"
-msgstr ""
+msgstr "Tabellen är inte tillgänglig för simulering"
 
-#: ../contents/ui/main.qml:1293
+#: contents/ui/main.qml:1359
 msgid "Slashing"
-msgstr ""
+msgstr "Slashing"
 
-#: ../contents/ui/main.qml:1294
+#: contents/ui/main.qml:1360
 msgid "Hooking"
-msgstr ""
+msgstr "Hakning"
 
-#: ../contents/ui/main.qml:1295
+#: contents/ui/main.qml:1361
 msgid "Roughing"
-msgstr ""
+msgstr "Roughing"
 
-#: ../contents/ui/main.qml:1296
+#: contents/ui/main.qml:1362
 msgid "High sticking"
-msgstr ""
+msgstr "Hög klubba"
 
-#: ../contents/ui/main.qml:1297
+#: contents/ui/main.qml:1363
 msgid "Tripping"
-msgstr ""
+msgstr "Tripping"
 
-#: ../contents/ui/main.qml:1298
-#, fuzzy
+#: contents/ui/main.qml:1364
 msgid "Interference"
 msgstr "Eastern Conference"
 
-#: ../contents/ui/main.qml:1299
+#: contents/ui/main.qml:1365
 msgid "Holding"
-msgstr ""
+msgstr "Holding"
 
-#: ../contents/ui/main.qml:1300
+#: contents/ui/main.qml:1366
 msgid "Holding the stick"
-msgstr ""
+msgstr "Holding av klubban"
 
-#: ../contents/ui/main.qml:1301
+#: contents/ui/main.qml:1367
 msgid "Elbowing"
-msgstr ""
+msgstr "Armbågstackling"
 
-#: ../contents/ui/main.qml:1302
+#: contents/ui/main.qml:1368
 msgid "Charging"
-msgstr ""
+msgstr "Charging"
 
-#: ../contents/ui/main.qml:1303
-#, fuzzy
+#: contents/ui/main.qml:1369
 msgid "Boarding"
 msgstr "Laddar…"
 
-#: ../contents/ui/main.qml:1304
+#: contents/ui/main.qml:1370
 msgid "Cross-checking"
-msgstr ""
+msgstr "Crosschecking"
 
-#: ../contents/ui/main.qml:1305
+#: contents/ui/main.qml:1371
 msgid "Delay of game"
-msgstr ""
+msgstr "Fördröjning av spelet"
 
-#: ../contents/ui/main.qml:1306
+#: contents/ui/main.qml:1372
 msgid "Unsportsmanlike conduct"
-msgstr ""
+msgstr "Osportsligt uppträdande"
 
-#: ../contents/ui/main.qml:1307
+#: contents/ui/main.qml:1373
 msgid "Too many men"
-msgstr ""
+msgstr "För många spelare på isen"
 
-#: ../contents/ui/main.qml:1308
-#, fuzzy
+#: contents/ui/main.qml:1374
 msgid "Goalie interference"
 msgstr "Konferensvinnare"
 
-#: ../contents/ui/main.qml:1309
+#: contents/ui/main.qml:1375
 msgid "Misconduct"
-msgstr ""
+msgstr "Misconduct"
 
-#: ../contents/ui/main.qml:1310
+#: contents/ui/main.qml:1376
 msgid "Game misconduct"
-msgstr ""
+msgstr "Game misconduct"
 
-#: ../contents/ui/main.qml:1311
+#: contents/ui/main.qml:1377
 msgid "Fighting"
-msgstr ""
+msgstr "Slagsmål"
 
-#: ../contents/ui/main.qml:1312
+#: contents/ui/main.qml:1378
 msgid "Instigating"
-msgstr ""
+msgstr "Uppvigling till slagsmål"
 
-#: ../contents/ui/main.qml:1313
-#, fuzzy
+#: contents/ui/main.qml:1379
 msgid "Diving"
 msgstr "Divisioner"
 
-#: ../contents/ui/main.qml:1314
+#: contents/ui/main.qml:1380
 msgid "Embellishment"
-msgstr ""
+msgstr "Förstärkning"
 
-#: ../contents/ui/main.qml:1315
+#: contents/ui/main.qml:1381
 msgid "Kneeing"
-msgstr ""
+msgstr "Knätackling"
 
-#: ../contents/ui/main.qml:1316
+#: contents/ui/main.qml:1382
 msgid "Spearing"
-msgstr ""
+msgstr "Spjutning"
 
-#: ../contents/ui/main.qml:1317
-#, fuzzy
+#: contents/ui/main.qml:1383
 msgid "Butt-ending"
 msgstr "Tabell"
 
-#: ../contents/ui/main.qml:1318
+#: contents/ui/main.qml:1384
 msgid "Checking from behind"
-msgstr ""
+msgstr "Tackling bakifrån"
 
-#: ../contents/ui/main.qml:1319
+#: contents/ui/main.qml:1385
 msgid "Head contact"
-msgstr ""
+msgstr "Huvudkontakt"
 
-#: ../contents/ui/main.qml:1320
+#: contents/ui/main.qml:1386
 msgid "Match penalty"
-msgstr ""
+msgstr "Matchstraff"
 
-#: ../contents/ui/main.qml:1396 ../contents/ui/main.qml:1408
+#: contents/ui/main.qml:1480 contents/ui/main.qml:1492
 msgid "No results"
-msgstr ""
+msgstr "Inga resultat"
 
-#: ../contents/ui/main.qml:1761
+#: contents/ui/main.qml:1926
 msgid "First Round"
 msgstr "Första rundan"
 
-#: ../contents/ui/main.qml:1762
+#: contents/ui/main.qml:1927
 msgid "Second Round"
 msgstr "Andra rundan"
 
-#: ../contents/ui/main.qml:1763
+#: contents/ui/main.qml:1928
 msgid "Conference Finals"
 msgstr "Conference Finals"
 
-#: ../contents/ui/main.qml:1764
+#: contents/ui/main.qml:1929
 msgid "Stanley Cup Final"
 msgstr "Stanley Cup-final"
 
-#: ../contents/ui/main.qml:2772
+#: contents/ui/main.qml:3057
 msgid "Atlantic"
 msgstr "Atlantic"
 
-#: ../contents/ui/main.qml:2772
+#: contents/ui/main.qml:3057
 msgid "Metropolitan"
 msgstr "Metropolitan"
 
-#: ../contents/ui/main.qml:2772
+#: contents/ui/main.qml:3057
 msgid "Central"
 msgstr "Central"
 
-#: ../contents/ui/main.qml:2772
+#: contents/ui/main.qml:3057
 msgid "Pacific"
 msgstr "Pacific"
 
-#: ../contents/ui/main.qml:2773
+#: contents/ui/main.qml:3058
 msgid "Eastern Conference"
 msgstr "Eastern Conference"
 
-#: ../contents/ui/main.qml:2773
+#: contents/ui/main.qml:3058
 msgid "Western Conference"
 msgstr "Western Conference"
 
-#: ../contents/config/config.qml:6
-msgid "General"
-msgstr ""
+#: contents/ui/configDisplay.qml:95
+msgid "Status badge colors"
+msgstr "Färger för statusmärken"
 
-#~ msgid "Intermission"
-#~ msgstr "Periodpaus"
+#: contents/ui/configDisplay.qml:99
+msgid "LIVE:"
+msgstr "LIVE"
+
+#: contents/ui/configDisplay.qml:104
+msgid "Choose LIVE color"
+msgstr "Välj färg för LIVE"
+
+#: contents/ui/configDisplay.qml:130 contents/ui/configDisplay.qml:167
+#: contents/ui/configDisplay.qml:204
+msgid "Reset to default"
+msgstr "Återställ standard"
+
+#: contents/ui/configDisplay.qml:136
+msgid "Upcoming:"
+msgstr "Kommande"
+
+#: contents/ui/configDisplay.qml:141
+msgid "Choose Upcoming color"
+msgstr "Välj färg för kommande matcher"
+
+#: contents/ui/configDisplay.qml:173
+msgid "Final:"
+msgstr "Slutresultat"
+
+#: contents/ui/configDisplay.qml:178
+msgid "Choose Final color"
+msgstr "Välj färg för avslutade matcher"
+
+#: contents/ui/configDisplay.qml:211
+msgid "Badge options"
+msgstr "Alternativ för statusmärke"
+
+#: contents/ui/configDisplay.qml:214
+msgid "Show OT/SO suffix in badge"
+msgstr "Visa OT/SO-suffix på märket"
+
+#: contents/ui/configDisplay.qml:219
+msgid "Show upcoming game time under badge"
+msgstr "Visa kommande matchtid under märket"
+
+#: contents/ui/configDisplay.qml:226
+msgid "Team display"
+msgstr "Lagvisning"
+
+#: contents/ui/configDisplay.qml:229
+msgid "Icon style:"
+msgstr "Ikonstil:"
+
+#: contents/ui/configDisplay.qml:232
+msgid "Pastilles"
+msgstr "Brickor"
+
+#: contents/ui/configDisplay.qml:237
+msgid "Logos"
+msgstr "Logotyper"
+
+#: contents/ui/configDisplay.qml:245
+msgid "Layout"
+msgstr "Layout"
+
+#: contents/ui/configDisplay.qml:248
+msgid "Desktop:"
+msgstr "Skrivbord:"
+
+#: contents/ui/configDisplay.qml:249
+msgid "Compact desktop mode (favorite team only)"
+msgstr "Kompakt skrivbordsläge (endast favoritlaget)"
+
+#: contents/ui/configDisplay.qml:255
+msgid "Desktop orientation:"
+msgstr "Skrivbordsorientering:"
+
+#: contents/ui/configDisplay.qml:256
+msgid "Vertical"
+msgstr "Vertikal"
+
+#: contents/ui/configDisplay.qml:256
+msgid "Horizontal"
+msgstr "Horisontell"
+
+#: contents/ui/configDisplay.qml:262
+msgid "Desktop card size:"
+msgstr "Storlek på skrivbordskort:"
+
+#: contents/ui/configDisplay.qml:283
+msgid "Popup content size:"
+msgstr "Storlek på popup-innehåll:"
+
+#: contents/ui/configDisplay.qml:303
+msgid "Desktop logo/badge size:"
+msgstr "Storlek på skrivbordslogotyp/märke:"
+
+#: contents/ui/configDisplay.qml:324
+msgid "Desktop font size:"
+msgstr "Teckenstorlek på skrivbordet:"
+
+#: contents/ui/configDisplay.qml:332
+msgid "pixels"
+msgstr "pixlar"
+
+#: contents/ui/configDisplay.qml:335 contents/ui/configDisplay.qml:361
+msgid "Desktop font family:"
+msgstr "Typsnitt på skrivbordet:"
+
+#: contents/ui/configDisplay.qml:339
+msgid "System default"
+msgstr "Systemstandard"
+
+#: contents/ui/configDisplay.qml:345
+msgid "Choose font…"
+msgstr "Välj typsnitt…"
+
+#: contents/ui/configDisplay.qml:354
+msgid "Use system default"
+msgstr "Använd systemstandard"
+
+#: contents/ui/configDisplay.qml:371
+msgid "Score layout:"
+msgstr "Poänglayout:"
+
+#: contents/ui/configDisplay.qml:372
+msgid "Score below (column)"
+msgstr "Poäng under (kolumn)"
+
+#: contents/ui/configDisplay.qml:372
+msgid "Score next to name (row)"
+msgstr "Poäng bredvid namn (rad)"
+
+#: contents/ui/configDisplay.qml:372
+msgid "Ultra-compact (dots + score)"
+msgstr "Ultrakompakt (punkter + poäng)"
+
+#: contents/ui/configDisplay.qml:388
+msgid "N/A (desktop widget)"
+msgstr "Ej tillgängligt (skrivbordswidget)"
+
+#: contents/ui/configDisplay.qml:388
+msgid "Fixed (vertical panel)"
+msgstr "Fast (vertikal panel)"
+
+#: contents/ui/configDisplay.qml:394
+msgid "Spacing between games:"
+msgstr "Avstånd mellan matcher:"
+
+#: contents/ui/configDisplay.qml:407
+msgid "Date mode:"
+msgstr "Tidsläge:"
+
+#: contents/ui/configDisplay.qml:408
+msgid "Local timezone (computer)"
+msgstr "Lokal tidszon (dator)"
+
+#: contents/ui/configDisplay.qml:408
+msgid "Venue timezone (arena)"
+msgstr "Arenans tidszon"
+
+#~ msgid "Season stats"
+#~ msgstr "Säsongsstatistik"
+
+#~ msgid "Playoff stats"
+#~ msgstr "Slutspelsstatistik"
+
+#~ msgid "Schedule"
+#~ msgstr "Spelschema"
 
 #~ msgid "Losses"
 #~ msgstr "Förluster"
-
-#~ msgid "WESTERN CONFERENCE"
-#~ msgstr "WESTERN CONFERENCE"
-
-#~ msgid "EASTERN CONFERENCE"
-#~ msgstr "EASTERN CONFERENCE"
-
-#~ msgid "STANLEY CUP FINALS"
-#~ msgstr "STANLEY CUP-FINAL"
 
 #~ msgid "FINALS"
 #~ msgstr "FINAL"

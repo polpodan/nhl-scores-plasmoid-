@@ -4,7 +4,7 @@
 
 A real-time NHL scores applet for KDE Plasma 6. Displays live scores, schedules, standings, player stats, team hubs, league leaders, and playoff information directly in your panel or desktop.
 
-![Version](https://img.shields.io/badge/version-6.2.0-blue)
+![Version](https://img.shields.io/badge/version-6.3.0-blue)
 ![Plasma](https://img.shields.io/badge/Plasma-6-informational)
 ![License](https://img.shields.io/badge/license-GPL--3.0--or--later-green)
 
@@ -24,7 +24,7 @@ A real-time NHL scores applet for KDE Plasma 6. Displays live scores, schedules,
 - **Goal highlights** — 🎬 Watch goal videos directly via official NHL player.
 - **Team hub** — click any team logo to open a full team page: record, standings, championships, player stats, and season calendar.
 - **Player search** — 🔍 Search any NHL player (active or retired) by name.
-- **Multi-language support** — fully localized in 8 languages: EN, FR, RU, FI, SV, DE, CS, SK.
+- **Multi-language support** — fully translated in 8 languages: EN, FR, RU, FI, SV, DE, CS, and SK.
 
 ---
 
@@ -67,7 +67,7 @@ Un applet de scores NHL en temps réel pour KDE Plasma 6. Affiche les scores en 
 - **Faits saillants (vidéo)** — 🎬 Visionnez les buts directement depuis le hub via le lecteur officiel de la NHL.
 - **Hub d'équipe** — cliquez sur n'importe quel logo pour ouvrir une page complète : fiche, classement, championnats, statistiques des joueurs et calendrier.
 - **Recherche de joueurs** — bouton 🔍 pour chercher n'importe quel joueur NHL (actif ou retraité).
-- **Support multilingue** — entièrement traduit en 8 langues : EN, FR, RU, FI, SV, DE, CS, SK.
+- **Support multilingue** — entièrement traduit en 8 langues : EN, FR, RU, FI, SV, DE, CS et SK.
 
 ---
 

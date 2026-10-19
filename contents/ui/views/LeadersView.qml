@@ -20,7 +20,13 @@ Item {
 
         RowLayout {
             Layout.fillWidth: true
-            Layout.leftMargin: 8; Layout.topMargin: 4; Layout.bottomMargin: 2
+            Layout.leftMargin: 8; Layout.topMargin: 4; Layout.bottomMargin: 2; Layout.rightMargin: 8
+            Button {
+                icon.name: "window-close"
+                flat: true
+                display: AbstractButton.IconOnly
+                onClicked: if (controller) controller.closePopup()
+            }
             Button {
                 text: i18n("‹ Match")
                 icon.name: "go-previous"; flat: true

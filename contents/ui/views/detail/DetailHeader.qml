@@ -36,11 +36,13 @@ ColumnLayout {
                     fillMode: Image.PreserveAspectFit
                     smooth: true
                 }
-                HoverHandler {
-                    cursorShape: Qt.PointingHandCursor
-                }
-                TapHandler {
-                    onTapped: {
+                MouseArea {
+                    anchors.fill: parent
+                    acceptedButtons: Qt.LeftButton
+                    hoverEnabled: true
+                    preventStealing: true
+                    cursorShape: containsMouse ? Qt.PointingHandCursor : Qt.ArrowCursor
+                    onClicked: {
                         if (controller && controller.det) controller.openTeamHub(controller.det.away, "detail")
                     }
                 }
@@ -166,11 +168,13 @@ ColumnLayout {
                     fillMode: Image.PreserveAspectFit
                     smooth: true
                 }
-                HoverHandler {
-                    cursorShape: Qt.PointingHandCursor
-                }
-                TapHandler {
-                    onTapped: {
+                MouseArea {
+                    anchors.fill: parent
+                    acceptedButtons: Qt.LeftButton
+                    hoverEnabled: true
+                    preventStealing: true
+                    cursorShape: containsMouse ? Qt.PointingHandCursor : Qt.ArrowCursor
+                    onClicked: {
                         if (controller && controller.det) controller.openTeamHub(controller.det.home, 'detail')
                     }
                 }

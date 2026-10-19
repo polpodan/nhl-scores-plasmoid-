@@ -134,7 +134,7 @@ Item {
     }
 
     implicitWidth: compactMode ? 240 : (horizontalLayout ? 700 : 440)
-    implicitHeight: compactMode ? 120 : (horizontalLayout ? 380 : 520)
+    implicitHeight: compactMode ? 120 : (horizontalLayout ? 300 : 520)
 
     readonly property int hubW: (controller && controller.styles) ? controller.styles.hubWidth : 320
     readonly property int cardW: (controller && controller.styles) ? controller.styles.cardWidth : 480

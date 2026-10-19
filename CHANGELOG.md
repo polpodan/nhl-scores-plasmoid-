@@ -2,6 +2,27 @@
 
 All notable changes to this project will be documented in this file.
 
+## [6.3.0] - 2026-10-18
+
+### Added
+- Added desktop popup access to match details, team hubs, season schedules, and team statistics.
+- Added desktop popup navigation for standings, league leaders, franchise leaders, player search, calendars, and day views.
+- Added controls to adjust desktop card layouts and popup content size.
+
+### Improved
+- Kept the desktop popup and panel applet on the same shared views and data loaders.
+- Updated the popup controller bridge so calendar, search, team statistics, franchise leaders, and venue-time controls work from desktop views.
+
+### Fixed
+- Fixed team-stat links opening the schedule instead of current-season statistics in the desktop popup.
+- Fixed season and season-type changes failing to refresh team statistics in the popup.
+- Fixed clicks on a team's upcoming calendar game closing the popup when the same game was already selected.
+- Fixed desktop popup navigation actions that did not reach their data-loading functions.
+
+### Translations
+- Refreshed the gettext template and completed all current interface strings in the French, Russian, Finnish, Swedish, German, Czech, and Slovak catalogs.
+- Updated plural rules and translation metadata for every catalog.
+
 ## [6.2.0] - 2026-09-28
 
 ### Added

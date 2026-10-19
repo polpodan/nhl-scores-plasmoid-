@@ -73,6 +73,8 @@ KCM.SimpleKCM {
     property int cfg_desktopCardScaleDefault
     property int cfg_desktopBadgeScale
     property int cfg_desktopBadgeScaleDefault
+    property int cfg_popupInfoScale
+    property int cfg_popupInfoScaleDefault
     property int cfg_desktopFontSize
     property int cfg_desktopFontSizeDefault
     property string cfg_desktopFontFamily
@@ -273,6 +275,26 @@ KCM.SimpleKCM {
             }
             QQC2.Label {
                 text: Math.round(desktopCardScaleSlider.value) + "%"
+                Layout.preferredWidth: 42
+                horizontalAlignment: Text.AlignRight
+            }
+        }
+        RowLayout {
+            Kirigami.FormData.label: i18n("Popup content size:")
+            QQC2.Slider {
+                id: popupInfoScaleSlider
+                from: 60
+                to: 120
+                stepSize: 5
+                snapMode: QQC2.Slider.SnapAlways
+                value: page.cfg_popupInfoScale || 85
+                property bool ready: false
+                Component.onCompleted: ready = true
+                onValueChanged: if (ready) page.cfg_popupInfoScale = Math.round(value)
+                Layout.fillWidth: true
+            }
+            QQC2.Label {
+                text: Math.round(popupInfoScaleSlider.value) + "%"
                 Layout.preferredWidth: 42
                 horizontalAlignment: Text.AlignRight
             }

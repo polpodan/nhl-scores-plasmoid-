@@ -54,6 +54,9 @@
     <entry name="desktopBadgeScale" type="Int">
       <default>100</default>
     </entry>
+    <entry name="popupInfoScale" type="Int">
+      <default>85</default>
+    </entry>
     <entry name="desktopFontSize" type="Int">
       <default>12</default>
     </entry>

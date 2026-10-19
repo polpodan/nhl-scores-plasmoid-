@@ -483,8 +483,7 @@ PlasmoidItem {
                            + "   ·  " + i18n("Final"))
             }
         }
-        return lines.join("
-")
+        return lines.join("\n")
     }
     toolTipSubText: _tooltipSub
 
@@ -503,6 +502,10 @@ PlasmoidItem {
     }
 
     function openStandings() {
+        if (root.isDesktop && root.popupRef) {
+            root.popupRef.openPopupStandings()
+            return
+        }
         nav.standings = true
         nav.leaders   = false
         nav.search    = false
@@ -515,6 +518,10 @@ PlasmoidItem {
     }
 
     function openLeaders() {
+        if (root.isDesktop && root.popupRef) {
+            root.popupRef.openPopupLeaders()
+            return
+        }
         nav.leaders   = true
         nav.standings = false
         nav.search    = false
@@ -524,6 +531,12 @@ PlasmoidItem {
         nav.dayView   = false
         nav.franchiseLeaders = false
         fetchLeaders()
+    }
+
+    function closePopup() {
+        nav.standings = false
+        nav.leaders = false
+        expanded = false
     }
 
     // ── Clignotement de score sur but ────────────────────────────────────
@@ -574,6 +587,7 @@ PlasmoidItem {
     property string desktopOrientation: Plasmoid.configuration.desktopOrientation || 'vertical'
     property int desktopCardScale: Math.max(70, Math.min(130, Number(Plasmoid.configuration.desktopCardScale || 100)))
     property int desktopBadgeScale: Math.max(60, Math.min(160, Number(Plasmoid.configuration.desktopBadgeScale || 100)))
+    property int popupInfoScale: Math.max(60, Math.min(120, Number(Plasmoid.configuration.popupInfoScale || 85)))
     property int desktopFontSize: Plasmoid.configuration.desktopFontSize || 12
     property string desktopFontFamily: Plasmoid.configuration.desktopFontFamily || ''
     property var popupRef: null
@@ -1699,7 +1713,6 @@ PlasmoidItem {
     // ── Ouvrir le hub d'équipe ──────────────────────────────────────
     function fetchTeamHub(teamCode, from) {
         hub.code    = teamCode
-        hub.stanleyCups = Logic.getStanleyCupsCount(teamCode)
         sch.team    = teamCode // Important pour le calendrier
         hub.from    = from || 'detail'
         hub.loading = true
@@ -2528,32 +2541,9 @@ PlasmoidItem {
     }
 
     function openDetail(gid, away, home, ag, hg, status, ptype, period, remain, start, interm, sitCode, intermRemain) {
-        // En mode compact bureau, on ouvre le popup séparé au lieu de changer la vue interne
-        // detailPopup est maintenant défini dans fullRepresentation
-        if (root.isDesktop && root.showCompactDesktop && root.popupRef) {
-            // TOGGLE : si le popup est déjà ouvert pour le même match, on le ferme
-            if (root.popupRef.visible && String(det.gameId) === String(gid)) {
-                root.popupRef.visible = false
-                return
-            }
-
-            det.gameId  = gid
-            det.away    = away
-            det.home    = home
-            det.ag      = ag
-            det.hg      = hg
-            det.status  = status
-            det.pType   = ptype
-            det.period  = period
-            det.remain  = remain
-            det.start   = start
-            det.interm  = interm || false
-            det.intermRemain = intermRemain || ""
-            det.sitCode = sitCode || '1551'
-            det.view    = 'goals'
-            fetchH2H(away, home, gid)
-            
-            root.popupRef.visible = true
+        // En mode bureau, afficher le match dans le popup afin de garder le tableau visible.
+        if (root.isDesktop && root.popupRef) {
+            root.popupRef.openGameDetail(gid, away, home, ag, hg, status, ptype, period, remain, start, interm, sitCode, intermRemain)
             return
         }
 
@@ -3104,9 +3094,9 @@ PlasmoidItem {
     fullRepresentation: Item {
         id: fullRoot
         implicitWidth: root.isDesktop && root.desktopOrientation === "horizontal" ? 700 : 440
-        implicitHeight: root.isDesktop && root.desktopOrientation === "horizontal" ? 380 : 520
+        implicitHeight: root.isDesktop && root.desktopOrientation === "horizontal" ? 300 : 520
         Layout.minimumWidth: root.showCompactDesktop ? 160 : (root.desktopOrientation === "horizontal" ? 420 : 400)
-        Layout.minimumHeight: root.showCompactDesktop ? 60 : 300
+        Layout.minimumHeight: root.showCompactDesktop ? 60 : (root.desktopOrientation === "horizontal" ? 230 : 300)
         Layout.fillWidth:  root.isDesktop
         Layout.fillHeight: root.isDesktop
 
@@ -3115,6 +3105,7 @@ PlasmoidItem {
             id: popupNav
             property bool standings: false; property bool leaders: false; property bool search: false
             property bool teamHub: false; property bool player: false; property bool schedule: false
+            property bool scheduleShowStats: false
             property bool franchiseLeaders: false; property bool bracket: false; property bool calendar: false
             property bool dayView: false; property bool detail: true
 
@@ -3141,6 +3132,7 @@ PlasmoidItem {
             property var styles: root.styles
             property color liveColor: root.liveColor; property bool showLogos: root.showLogos
             property bool showAllTeams: root.showAllTeams; property var favoriteTeams: root.favoriteTeams
+            property string dateMode: root.dateMode
             property var nav: popupNav; property bool isPopup: true; property var popupRef: detailPopup
 
             function teamLogoUrl(c) { return root.teamLogoUrl(c) }
@@ -3151,6 +3143,7 @@ PlasmoidItem {
             function livePeriodText(p,n) { return root.livePeriodText(p,n) }
             function localTimeStr(m) { return root.localTimeStr(m) }
             function localeDateLong(m) { return root.localeDateLong(m) }
+            function dayViewTimeLabel(m,h) { return root.dayViewTimeLabel(m,h) }
             function statusColor(s) { return root.statusColor(s) }
             function badgeLine1(st, rs, pt, p, lr, sm, ht, i) { return root.badgeLine1(st, rs, pt, p, lr, sm, ht, i) }
             function badgeLine2(st, sm, ht, pt, p, lr, i, ir) { return root.badgeLine2(st, sm, ht, pt, p, lr, i, ir) }
@@ -3158,43 +3151,154 @@ PlasmoidItem {
             function blinkOpacity(g,s) { return root.blinkOpacity(g,s) }
             function gameCenterUrl(a,h,s,g) { return root.gameCenterUrl(a,h,s,g) }
             function buildStandingsModel() { root.buildStandingsModel() }
+            function fetchLeaders() { root.fetchLeaders() }
+            function fetchLeadersFiltered(fF, fD, fG, fR) { root.fetchLeadersFiltered(fF, fD, fG, fR) }
+            function fetchSearch(q) { root.fetchSearch(q) }
+            function fetchCalendarMonth(y,m) { root.fetchCalendarMonth(y,m) }
+            function fetchFranchiseLeaders(c) { root.fetchFranchiseLeaders(c) }
+            function fetchTeamStats(c) { root.fetchTeamStats(c) }
             function refresh() { root.fetchDetail(root.det.gameId) }
             function closePopup() { detailPopup.visible = false }
             function goBack() { if (popupStack.depth > 1) popupStack.pop(); else detailPopup.visible = false }
 
-            function openStandings() { popupNav.standings=true; root.fetchStandings(); popupStack.push(standingsViewComp, {"ctrl": popupProxy}) }
-            function openLeaders() { popupNav.leaders=true; root.fetchLeaders(); popupStack.push(leadersViewComp, {"ctrl": popupProxy}) }
+            function resetPopupViews() {
+                popupNav.standings = false
+                popupNav.leaders = false
+                popupNav.search = false
+                popupNav.teamHub = false
+                popupNav.player = false
+                popupNav.schedule = false
+                popupNav.scheduleShowStats = false
+                popupNav.franchiseLeaders = false
+                popupNav.bracket = false
+                popupNav.calendar = false
+                popupNav.dayView = false
+                while (popupStack.depth > 1) popupStack.pop()
+            }
+            function openStandings() {
+                resetPopupViews()
+                popupNav.standings = true
+                root.fetchStandings()
+                detailPopup.visible = true
+                popupStack.push(standingsViewComp, {"ctrl": popupProxy})
+            }
+            function openLeaders() {
+                resetPopupViews()
+                popupNav.leaders = true
+                root.fetchLeaders()
+                detailPopup.visible = true
+                popupStack.push(leadersViewComp, {"ctrl": popupProxy})
+            }
             function openSearch() { popupNav.search=true; popupStack.push(searchViewComp, {"ctrl": popupProxy}) }
-            function openTeamHub(c,f) { popupNav.teamHub=true; root.fetchTeamHub(c,f); popupStack.push(teamHubViewComp, {"ctrl": popupProxy}) }
+            function openTeamHub(c,f) {
+                // Revenir à la racine du popup avant d'afficher le hub d'équipe.
+                popupNav.standings = false
+                popupNav.leaders = false
+                popupNav.search = false
+                popupNav.teamHub = false
+                popupNav.player = false
+                popupNav.schedule = false
+                popupNav.scheduleShowStats = false
+                popupNav.franchiseLeaders = false
+                popupNav.bracket = false
+                popupNav.calendar = false
+                popupNav.dayView = false
+                while (popupStack.depth > 1) popupStack.pop()
+
+                root.fetchTeamHub(c, f || "detail")
+                popupNav.teamHub = true
+                popupStack.push(teamHubViewComp, {"ctrl": popupProxy})
+                detailPopup.visible = true
+            }
             function openPlayer(id,f) { popupNav.player=true; root.fetchPlayer(id); popupStack.push(playerViewComp, {"ctrl": popupProxy}) }
-            function openSchedule(c,s) { popupNav.schedule=true; if(s)root.fetchTeamStats(c); else root.fetchSchedule(c); popupStack.push(scheduleViewComp, {"ctrl": popupProxy}) }
+            function openSchedule(c,s) {
+                popupNav.scheduleShowStats = s === true
+                popupNav.schedule = true
+                root.sch.team = c
+                root.sch.skaters = []
+                root.sch.goalies = []
+                root.sch.statsError = ""
+                root.sch.statsLoading = false
+                root.sch.games = []
+                root.sch.error = ""
+                root.sch.loading = true
+                root.fetchSchedule(c)
+                if (s === true) root.fetchTeamStats(c)
+                popupStack.push(scheduleViewComp, {"ctrl": popupProxy})
+            }
             function openFranchiseLeaders(c) { popupNav.franchiseLeaders=true; root.fetchFranchiseLeaders(c); popupStack.push(franchiseLeadersViewComp, {"ctrl": popupProxy}) }
             function openPlayoffBracket() { popupNav.bracket=true; root.fetchPlayoffBracket(); popupStack.push(bracketViewComp, {"ctrl": popupProxy}) }
             function openSimulationBracket() { popupNav.bracket=true; root.fetchPlayoffBracket(); popupStack.push(bracketViewComp, {"ctrl": popupProxy}) }
             function openCalendar() { popupNav.calendar=true; popupStack.push(calendarViewComp, {"ctrl": popupProxy}) }
             function openDayView(d) { popupNav.dayView=true; root.fetchDayView(d); popupStack.push(dayViewComp, {"ctrl": popupProxy}) }
             function openDetail(gid,a,h,as,hs,st,pt,p,r,s,i,sc,ir) {
+                var popupWasVisible = detailPopup.visible
+                if (popupWasVisible && popupStack.depth === 1
+                        && String(root.det.gameId) === String(gid)) {
+                    detailPopup.visible = false
+                    return
+                }
+
+                // Si le popup affichait une autre vue, revenir au détail du match.
+                popupNav.standings = false
+                popupNav.leaders = false
+                popupNav.search = false
+                popupNav.teamHub = false
+                popupNav.player = false
+                popupNav.schedule = false
+                popupNav.franchiseLeaders = false
+                popupNav.bracket = false
+                popupNav.calendar = false
+                popupNav.dayView = false
+                while (popupStack.depth > 1) popupStack.pop()
+
                 root.det.gameId = gid; root.det.away = a; root.det.home = h;
                 root.det.ag = as; root.det.hg = hs; root.det.status = st;
                 root.det.pType = pt; root.det.period = p; root.det.remain = r;
                 root.det.start = s; root.det.interm = i; root.det.sitCode = sc;
                 root.det.intermRemain = ir || "";
-                root.fetchDetail(gid);
-                popupStack.push(detailViewComp, {"ctrl": popupProxy})
+                root.det.view = 'goals'
+                if (popupWasVisible) {
+                    // Le changement de match ne déclenche pas onVisibleChanged.
+                    root.fetchDetail(gid)
+                    root.fetchH2H(a, h, gid)
+                }
+                detailPopup.visible = true
             }
         }
 
         PlasmaCore.Dialog {
             id: detailPopup; visualParent: fullRoot; location: Plasmoid.location; type: PlasmaCore.Dialog.AppletPopup
             visible: false; flags: Qt.WindowStaysOnTopHint
+            function openGameDetail(gid,a,h,as,hs,st,pt,p,r,s,i,sc,ir) {
+                popupProxy.openDetail(gid,a,h,as,hs,st,pt,p,r,s,i,sc,ir)
+            }
+            function openPopupStandings() { popupProxy.openStandings() }
+            function openPopupLeaders() { popupProxy.openLeaders() }
             mainItem: Item {
-                width: 440; height: 540
+                width: Math.round(440 * root.popupInfoScale / 100)
+                height: Math.round(540 * root.popupInfoScale / 100)
                 StackView {
-                    id: popupStack; anchors.fill: parent; initialItem: detailViewComp
+                    id: popupStack
+                    width: 440
+                    height: 540
+                    transform: Scale {
+                        xScale: root.popupInfoScale / 100
+                        yScale: root.popupInfoScale / 100
+                        origin.x: 0
+                        origin.y: 0
+                    }
+                    initialItem: detailViewComp
                     Component.onCompleted: if (currentItem) currentItem.ctrl = popupProxy
                 }
             }
-            onVisibleChanged: { if (visible) { while(popupStack.depth > 1) popupStack.pop(); root.fetchDetail(root.det.gameId) } }
+            onVisibleChanged: {
+                if (visible) {
+                    while (popupStack.depth > 1) popupStack.pop()
+                    if (!popupNav.standings && !popupNav.leaders && !popupNav.teamHub && !popupNav.player && !popupNav.schedule && !popupNav.franchiseLeaders && !popupNav.bracket && !popupNav.calendar && !popupNav.dayView && !popupNav.search)
+                        root.fetchDetail(root.det.gameId)
+                }
+            }
             Component.onCompleted: root.popupRef = detailPopup
         }
 

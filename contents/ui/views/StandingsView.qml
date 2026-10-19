@@ -28,6 +28,12 @@ Item {
                 Layout.fillWidth: true
                 Layout.leftMargin: 8; Layout.topMargin: 4; Layout.rightMargin: 8
                 Button {
+                    icon.name: "window-close"
+                    flat: true
+                    display: AbstractButton.IconOnly
+                    onClicked: if (controller) controller.closePopup()
+                }
+                Button {
                     text: controller && controller.nav.teamHub ? i18n("‹ Team")
                           : controller && controller.nav.detail ? i18n("‹ Match")
                           : i18n("‹ Back")
@@ -105,21 +111,23 @@ Item {
             Layout.fillWidth: true
             Layout.fillHeight: true
             visible: controller && !controller.std.loading && controller.std.error === ""
-            contentWidth: availableWidth
+            contentWidth: controller && controller.std.mode === 'league'
+                          ? Math.max(580, availableWidth) : availableWidth
             ScrollBar.horizontal.policy: (controller && controller.std.mode === 'league') ? ScrollBar.AsNeeded : ScrollBar.AlwaysOff
             clip: true
 
             Item {
-                width: standingsScroll.availableWidth
+                width: standingsScroll.contentWidth
                 height: standingsScroll.availableHeight
 
                 ListView {
                     id: standingsListView
                     width: (controller && controller.std.mode === 'league')
-                           ? Math.max(580, parent.width)
+                           ? parent.width
                            : Math.min(340, parent.width)
                     height: parent.height
-                    anchors.horizontalCenter: parent.horizontalCenter
+                    x: (controller && controller.std.mode === 'league')
+                       ? 0 : Math.max(0, (parent.width - width) / 2)
                     model: controller ? controller.standingsFlatModelAlias : null
                     interactive: true
                     spacing: 0
